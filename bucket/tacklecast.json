@@ -1,0 +1,24 @@
+{
+    "version": "3.0.0",
+    "description": "Lightweight, low-latency capture card viewer for Windows and Linux",
+    "homepage": "https://github.com/SaltedByte/TackleCast",
+    "license": "MIT",
+    "url": "https://github.com/SaltedByte/TackleCast/releases/download/v3.0.0/TackleCast-Windows-x86_64.zip",
+    "hash": "eb50af45ab68ccc78a99479ff11219badee353a322968c2f3c925d808d8aa700",
+    "shortcuts": [
+        [
+            "TackleCast.exe",
+            "TackleCast"
+        ]
+    ],
+    "checkver": {
+        "github": "https://github.com/SaltedByte/TackleCast"
+    },
+    "autoupdate": {
+        "url": "https://github.com/SaltedByte/TackleCast/releases/download/v$version/TackleCast-Windows-x86_64.zip",
+        "hash": {
+            "url": "https://github.com/SaltedByte/TackleCast/releases/download/v$version/TackleCast-Windows-x86_64.zip.sha256",
+            "regex": "^([a-f0-9]{64})"
+        }
+    }
+}
