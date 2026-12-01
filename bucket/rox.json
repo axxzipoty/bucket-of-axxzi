@@ -1,12 +1,12 @@
 {
-    "version": "1.36.2",
+    "version": "1.36.3",
     "description": "Desktop music player for large, carefully tagged local libraries. Rust, gpui-based; composable panels, deep tagging, smart playlists, scrobbling",
     "homepage": "https://rox.music",
     "license": "AGPL-3.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/zealsprince/rox/releases/download/v1.36.2/rox-v1.36.2-windows-x86_64.zip",
-            "hash": "f9c7f8f26af1b28b7a4e99ef337ed612a6963be5fa617d77d1de05473e95b089",
+            "url": "https://github.com/zealsprince/rox/releases/download/v1.36.3/rox-v1.36.3-windows-x86_64.zip",
+            "hash": "e3370aab4afde04fff55107e637f372b3e8beceda42bb439c9ef7272e5bcd939",
             "pre_install": "New-Item -Path \"$dir\\portable\" -ItemType File -Force | Out-Null"
         }
     },
