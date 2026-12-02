@@ -1,12 +1,12 @@
 {
-    "version": "2026.48.3",
+    "version": "2026.49.0",
     "description": "Local AI server for chat, coding, speech, and image generation.",
     "homepage": "https://lemonade-server.ai/",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/lemonade-sdk/lemonade/releases/download/v2026.48.3/lemonade.msi",
-            "hash": "341efd07422e2abdc17541f664a6eff35aa19d530b6c5c36b8ad3f2bd69d018e"
+            "url": "https://github.com/lemonade-sdk/lemonade/releases/download/v2026.49.0/lemonade.msi",
+            "hash": "5fa7991a3e7d50bc89751fd59cffc3884be7174c85fc76c30be5da30cbac4789"
         }
     },
     "extract_dir": "LocalApp\\lemonade_server",
