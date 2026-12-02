@@ -1,11 +1,11 @@
 {
-    "version": "1.3.1",
+    "version": "1.4.0",
     "description": "Virtual webcam that decides what a meeting sees: live camera, a freeze, a recorded loop, or a bad connection.",
     "homepage": "https://github.com/gen-x-coder/CoffeeBreakCamPro",
     "license": "MIT",
     "extract_dir": "CoffeeBreakCamPro",
-    "url": "https://github.com/gen-x-coder/CoffeeBreakCamPro/releases/download/v1.3.1/CoffeeBreakCamPro-v1.3.1-windows.zip",
-    "hash": "dd3c9dfe5ba400b4dfd8963a08f7ece33649e9ff00c03e2502d93c2f1d5378fe",
+    "url": "https://github.com/gen-x-coder/CoffeeBreakCamPro/releases/download/v1.4.0/CoffeeBreakCamPro-v1.4.0-windows.zip",
+    "hash": "ce7d2c01ceebab2050e031354bac72147a6953df1872020237b7abfd7cca2aad",
     "pre_install": "if (!(Test-Path \"$dir\\config.json\")) { new-item \"$dir\\config.json\" -itemtype file | out-null }",
     "shortcuts": [
         [
