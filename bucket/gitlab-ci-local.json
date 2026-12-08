@@ -1,12 +1,12 @@
 {
-    "version": "4.77.1",
+    "version": "4.78.0",
     "description": "Run GitLab pipelines locally as a shell or Docker executor",
     "homepage": "https://github.com/firecow/gitlab-ci-local",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/firecow/gitlab-ci-local/releases/download/4.77.1/gitlab-ci-local-windows-amd64.zip",
-            "hash": "128d60260e770ef0faa7d60150284ac61ebba683d8688a48fb8ce5301485cd8b"
+            "url": "https://github.com/firecow/gitlab-ci-local/releases/download/4.78.0/gitlab-ci-local-windows-amd64.zip",
+            "hash": "29349d5e02374f53584938a789856185bb4ee57f5ce14f071c2e53aaa8d586ee"
         }
     },
     "bin": "gitlab-ci-local.exe",
