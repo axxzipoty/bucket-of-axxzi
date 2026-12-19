@@ -1,13 +1,13 @@
 {
-    "version": "26.2.0.1",
+    "version": "26.2.0.2",
     "description": "end-4's illogical-impulse (ii) desktop shell for Hyprland, ported to run natively on Windows 10 and 11: bar, workspaces, search, widgets, screen recording and Material You colours from your wallpaper.",
     "license": {
         "identifier": "GPL-3.0",
         "url": "https://github.com/nunreasonable/ii-windows/blob/main/LICENSE"
     },
-    "url": "https://github.com/nunreasonable/ii-windows/releases/download/v26.2.0.1/ii-windows-26.2.0.1.zip",
+    "url": "https://github.com/nunreasonable/ii-windows/releases/download/v26.2.0.2/ii-windows-26.2.0.2.zip",
     "homepage": "https://github.com/nunreasonable/ii-windows",
-    "hash": "067ef5989a60b79fb4f20f6d614693321114248b0dc85a3c239620ad7481f700",
+    "hash": "9ca0c2514d7425742e6481a5e660c1c68b84d6bdc8343a0824f52dc37efbda32",
     "notes": [
         "The shell itself runs as qsw.exe; press Win+/ for the keybind list.",
         "This is the portable package. The official ii-windows-setup.exe (same release) installs to %LOCALAPPDATA%\\ii-windows with autostart, terminal theming and update notifications; scoop cannot replace that setup."
