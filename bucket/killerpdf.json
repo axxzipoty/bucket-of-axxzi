@@ -1,5 +1,5 @@
 {
-    "version": "1.9.11",
+    "version": "2.0.0",
     "description": "Free and open-source PDF editor for Windows.",
     "homepage": "https://killerpdf.net",
     "license": {
@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/SteveTheKiller/KillerPDF/releases/download/v1.9.11/KillerPDF-Portable.exe",
-            "hash": "a74944fe36c75f7ae85b8273ba2f7fa8d842ee2029e431c3dfd1645adebb4b8d"
+            "url": "https://github.com/SteveTheKiller/KillerPDF/releases/download/v2.0.0/KillerPDF-Portable.exe",
+            "hash": "a86200b1a44fd6be94a22b2c5269624781fccbcc88cda43d020ad11d9cfe0c8d"
         }
     },
     "bin": "KillerPDF-Portable.exe",
