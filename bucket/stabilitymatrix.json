@@ -1,13 +1,13 @@
 {
-    "version": "2.17.0",
+    "version": "2.17.1",
     "description": "Multi-Platform Package Manager for Stable Diffusion",
     "license": {
         "identifier": "AGPL-3.0",
         "url": "https://github.com/LykosAI/StabilityMatrix?tab=AGPL-3.0-1-ov-file"
     },
-    "url": "https://github.com/LykosAI/StabilityMatrix/releases/download/v2.17.0/StabilityMatrix-win-x64.zip",
+    "url": "https://github.com/LykosAI/StabilityMatrix/releases/download/v2.17.1/StabilityMatrix-win-x64.zip",
     "homepage": "https://github.com/LykosAI/StabilityMatrix",
-    "hash": "65091c477cb6a64891ab775ee484918eb32e8368559cd2d4b8c3e83222a35b2e",
+    "hash": "d0d5ccadf80ccd4614e3656e7339059f1552be36439a0636bd5431de7b920afe",
     "bin": "StabilityMatrix.exe",
     "shortcuts": [
         [
